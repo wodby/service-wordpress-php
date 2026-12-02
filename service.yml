@@ -11,25 +11,25 @@ labels:
 options:
 - version: '8.5'
   default: true
-  tag: 8.5-r22
-  digest: sha256:5c4d93ab66aa64169f6d8aa5a88bc3a1212807c9a73328ecfaa0ed41d7b39fbe
-  devTag: 8.5-dev-r22
-  devDigest: sha256:355b86839185deb713704308e6dbfe32851a4d55cc5f34ac74c5aa4f88d307dd
+  tag: 8.5-r23
+  digest: sha256:9df3c53d776c565ab46e09fac38884e8bb1b3b1dc931b99fbadc4f6df695578e
+  devTag: 8.5-dev-r23
+  devDigest: sha256:3d25caf39f6d0298282f3a330e6bcd1b33373b86a27ae0a0c847b8a59499ba28
 - version: '8.4'
-  tag: 8.4-r22
-  digest: sha256:7331d394851339e3029605e687fa8934132e4869f787bd2f80ae2c84c4bac907
-  devTag: 8.4-dev-r22
-  devDigest: sha256:7180871c4544d96b85966466383b606aacbe51bea9b222c475f23a0f19376cbf
+  tag: 8.4-r23
+  digest: sha256:ee169df66654f3bed470811ba518744a83a5ac001f2a5c2b133308695a15c2f2
+  devTag: 8.4-dev-r23
+  devDigest: sha256:3f3dd3018cfb2e2f20c0aad3509fe30f1fb17ec8033f7a891e33f23d098a1e9c
 - version: '8.3'
-  tag: 8.3-r22
-  digest: sha256:c455b8749732af7c95f644225765b7f7dd55c022452d32aa74927d41db624c35
-  devTag: 8.3-dev-r22
-  devDigest: sha256:a0e19c320ac8c3e0b1819c27246d6877f05e1f491397dbed436569e351c89085
+  tag: 8.3-r23
+  digest: sha256:c2da4d57fed91831336a13ef36e58fb6a100c6f150afb09558c9bf9d844daee5
+  devTag: 8.3-dev-r23
+  devDigest: sha256:c0313588e5bdddb356fd130665d6c05e6b684e2934cb6aa8f610090941aea525
 - version: '8.2'
-  tag: 8.2-r22
-  digest: sha256:b3664ca9b95f8da2e82d7ecd2e5e0f25f494e4b597090c8db9bb06749c63d87e
-  devTag: 8.2-dev-r22
-  devDigest: sha256:0265e974edd4dd09c7fab697967d348665b7de9a2384707ee3c01dd006c8ba97
+  tag: 8.2-r23
+  digest: sha256:d98c39b1d74ca72fa989090ee93fd2427df4f0f5b973a4e9c5d3674bcaef322b
+  devTag: 8.2-dev-r23
+  devDigest: sha256:da92f5d8289f4f4b201dfc5b957bbc71c39965e4791e958747dca7ad900316df
 links:
 - name: wp-content
   title: WP content storage
