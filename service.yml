@@ -3,7 +3,7 @@ type: service
 from: php
 guidance: GUIDANCE.md
 fromVersionConstraint: "^3.0.0"
-fromVersion: "3.4.7"
+fromVersion: "3.4.8"
 title: PHP (WordPress)
 labels:
 - wordpress
@@ -11,25 +11,25 @@ labels:
 options:
 - version: '8.5'
   default: true
-  tag: 8.5-r24
-  digest: sha256:6c64ae321a01b92975b0cccabdaa426a0c1395ca27141b7a80fc7251c049dea3
-  devTag: 8.5-dev-r24
-  devDigest: sha256:8d5853d112e5ddec374ebc687fd62f590436edf81be275f305e5933b0ca6df55
+  tag: 8.5-r25
+  digest: sha256:d768280455589b341b3d98c20200f86f37991aa617806c244a6de19f6910895d
+  devTag: 8.5-dev-r25
+  devDigest: sha256:b81b05b365263ac7c66dad322a1098e3df54a23837ff5b99dbf77e9e84b609f3
 - version: '8.4'
-  tag: 8.4-r24
-  digest: sha256:96c0961f631c93ecf08e0ff9b09a793c7a1e09f646526000d925c3520404c12e
-  devTag: 8.4-dev-r24
-  devDigest: sha256:4db27722a64acb6854ce5001f5291bdfab5bc53af52012e0422d6113aa91e925
+  tag: 8.4-r25
+  digest: sha256:974d5b80754814e7d41175fe16ac829e10e0abf90b567ea6682f8090953f609c
+  devTag: 8.4-dev-r25
+  devDigest: sha256:96b30aed1869d537325b883a714e18ec5409d04cbff2e8e0a061db07c97d6d92
 - version: '8.3'
-  tag: 8.3-r24
-  digest: sha256:ba785df58b869cbcbcd59aac6af65edde87e9bf72f4d754c3ddf688265b9d51d
-  devTag: 8.3-dev-r24
-  devDigest: sha256:58da8e348051f222411ab92ed841965e3494101c1d2a3552215c764eafa972e5
+  tag: 8.3-r25
+  digest: sha256:7361701695f8ba0d97bb6167a378806cc6237a9a8239c1400f5b5aa8a1f6ddd0
+  devTag: 8.3-dev-r25
+  devDigest: sha256:0269a5f3b3678a6ef5e44285e8ae627d134b62be26600db0bd156719b4efe1e6
 - version: '8.2'
-  tag: 8.2-r24
-  digest: sha256:d132a46f9da4c95d3a7cbc5bc53527bc3f3cea514b49b82edfc47fa669ad61d8
-  devTag: 8.2-dev-r24
-  devDigest: sha256:09b063feeb7a25f4cb37f282c6d6ca914f8ec0c169bd300709175fbaf1e91f5b
+  tag: 8.2-r25
+  digest: sha256:71a867a6a50d99500aad0d08c2db10c7a4411835be4ec3d58de528ef54b0c847
+  devTag: 8.2-dev-r25
+  devDigest: sha256:993d2e8b0d2b2f21a76f137a6486904a9b04267cb12df6b70db6ebf7aafb664f
 links:
 - name: wp-content
   title: WP content storage
